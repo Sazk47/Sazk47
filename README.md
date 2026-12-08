@@ -1,6 +1,6 @@
 Étudiant en Bachelor cybersécurité. En cours je fais du C/C++, du Java et du web, et sur mon temps je code surtout en React et Node.js.
 
-Je cherche un stage ou une alternance en cybersécurité ou en développement web.
+Je cherche un stage de juin à juillet 2027 en cybersécurité ou en développement web.
 
 ### Projets
 
