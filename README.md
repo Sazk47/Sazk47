@@ -1,6 +1,6 @@
-# Salut, moi c'est Jonathan 👋
+# Salut 👋
 
-Étudiant en 2ᵉ année de Bachelor informatique à **Ynov**. Je construis des applications web (React, TypeScript, Node.js) et j'apprends les bases bas niveau en C/C++.
+Étudiant en Bachelor informatique. Je construis des applications web (React, TypeScript, Node.js) et j'apprends les bases bas niveau en C/C++.
 
 🔎 **Je recherche** : un stage / une alternance en développement web.
 
@@ -26,8 +26,3 @@
 | [**Forum**](https://github.com/Sazk47/projet-forum) | Forum fullstack sans framework backend, en binôme. Auth, sujets, messages. | Node.js, SQLite, React, Docker |
 | [**Gestion de bibliothèque**](https://github.com/Sazk47/projet-gestion-biblio-langage-compile) | Application console CRUD : livres, recherche, emprunts, sauvegarde fichier. Architecture modulaire. | C, Makefile |
 | [**Machine à café**](https://github.com/Sazk47/evaluation-POO-) | Simulation orientée objet : stocks, monnayeur, maintenance. | Java, POO |
-
-## 📫 Me contacter
-
-- LinkedIn : <!-- https://www.linkedin.com/in/ton-profil -->
-- Email : <!-- ton.email@exemple.com -->
