@@ -1,28 +1,14 @@
-# Salut 👋
+Étudiant en Bachelor informatique. Je fais surtout du web (React, TypeScript, Node.js), et un peu de C/C++ et de Java en cours.
 
-Étudiant en Bachelor informatique. Je construis des applications web (React, TypeScript, Node.js) et j'apprends les bases bas niveau en C/C++.
+Je cherche un stage ou une alternance en développement web.
 
-🔎 **Je recherche** : un stage / une alternance en développement web.
+### Projets
 
-## 🛠️ Stack
+- [Pokédex](https://github.com/Sazk47/pokedex-react) : recherche, filtres, fiche par Pokémon et équipe de six, avec PokéAPI. React, TypeScript, Zustand. [Démo en ligne](https://pokedex-react-svzk.vercel.app)
+- [Forum](https://github.com/Sazk47/projet-forum) : forum fait à deux, backend Node.js sans framework, base SQLite, front React, lancé avec Docker.
+- [Gestion de bibliothèque](https://github.com/Sazk47/projet-gestion-biblio-langage-compile) : application console en C pour gérer des livres et des emprunts, avec sauvegarde dans un fichier.
+- [Machine à café](https://github.com/Sazk47/evaluation-POO-) : simulation en Java pour un exercice de POO (stocks, monnaie, entretien).
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+### Outils
 
-## 🚀 Projets phares
-
-| Projet | Description | Stack |
-|---|---|---|
-| [**Pokédex**](https://github.com/Sazk47/pokedex-react) · [démo](https://pokedex-react-svzk.vercel.app) | Pokédex cherchable et filtrable, fiche détaillée, constitution d'une équipe de 6. Données PokéAPI. | React, TypeScript, Zustand, Axios, Tailwind, Vercel |
-| [**Forum**](https://github.com/Sazk47/projet-forum) | Forum fullstack sans framework backend, en binôme. Auth, sujets, messages. | Node.js, SQLite, React, Docker |
-| [**Gestion de bibliothèque**](https://github.com/Sazk47/projet-gestion-biblio-langage-compile) | Application console CRUD : livres, recherche, emprunts, sauvegarde fichier. Architecture modulaire. | C, Makefile |
-| [**Machine à café**](https://github.com/Sazk47/evaluation-POO-) | Simulation orientée objet : stocks, monnayeur, maintenance. | Java, POO |
+TypeScript, JavaScript, React, Node.js, Tailwind, SQLite, Docker, C, C++, Java, Git
